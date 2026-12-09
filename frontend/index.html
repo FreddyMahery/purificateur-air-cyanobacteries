@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Material icon -->
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/style/styles.css" />
+    <link rel="stylesheet" href="/style/styles-responsive.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>" />
+    <title>Purificateur d'air · Tableau de bord</title>
+  </head>
+
+  <body>
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="main-sidebar">
+        <header class="aside-header">
+          <!--dark mode-->
+          <div class="close" id="closeSidebar">
+            <span class="material-icons-sharp"> close </span>
+          </div>
+        </header>
+        <!--fin mode dark-->
+      </aside>
+
+      <!-- Main -->
+      <main class="main-container">
+        <h1 class="main-title">Paramètres minimaux et variation de la qualité de l'air</h1>
+        <p id="bandeau" style="display:none;padding:8px 12px;margin:8px 0;border-radius:8px;background:#fff3cd;color:#664d03;font-weight:600"></p>
+
+        <!-- CARD -->
+        <div class="insights">
+          <div class="card">
+            <div class="card-container">
+              <div class="card-header">
+                <span class="material-icons-sharp"> device_thermostat </span>
+              </div>
+              <div class="card-body">
+                <div class="card-info">
+                  <h3>Température</h3>
+                  <h1>en °C</h1>
+                </div>
+
+                <div class="card-progress">
+                  <svg width="96" height="96">
+                    <circle
+                      id="circle1"
+                      cx="38"
+                      cy="38"
+                      r="36"
+                      class="stroke-yellow"
+                    ></circle>
+                  </svg>
+                  <div class="percentage">
+                    <p id="temperature">0</p>
+                  </div>
+                </div>
+              </div>
+              <div class="card-footer">
+                <small>Plage favorable à la culture : 25 à 35 °C</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-container">
+              <div class="card-header">
+                <span class="material-icons-sharp">
+                  air
+                  </span>
+              </div>
+              <div class="card-body">
+                <div class="card-info">
+                  <h3>Indice qualité d'air</h3>
+                  <h1>MQ135</h1>
+                </div>
+
+                <div class="card-progress">
+                  <svg width="96" height="96">
+                    <circle
+                      id="circle2"
+                      cx="38"
+                      cy="38"
+                      r="36"
+                      class="stroke-fuscha"
+                    ></circle>
+                  </svg>
+                  <div class="percentage">
+                    <p id="qualiteAire">0</p>
+                  </div>
+                </div>
+              </div>
+              <div class="card-footer">
+                <small>MQ135, ppm équivalent (non spécifique au CO₂)</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-container">
+              <div class="card-header">
+                <span class="material-icons-sharp"> water_drop </span>
+              </div>
+              <div class="card-body">
+                <div class="card-info">
+                  <h3>Potentiel Hydrogène</h3>
+                  <h1>pH (simulé)</h1>
+                </div>
+
+                <div class="card-progress">
+                  <svg width="96" height="96" class="stroke-cyan">
+                    <circle id="circle3" cx="38" cy="38" r="36"></circle>
+                  </svg>
+                  <div class="percentage">
+                    <p id="ph">7</p>
+                  </div>
+                </div>
+              </div>
+              <div class="card-footer">
+                <small>Valeur simulée : sonde de pH non intégrée au prototype</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- Sidebar droite -->
+      <div class="extrabar">
+        <header class="header-right">
+          <button class="toggle-menu-btn" id="openSidebar">
+            <span class="material-icons-sharp"> menu </span>
+          </button>
+
+          <div class="toggle-theme">
+            <span class="material-icons-sharp active"> tungsten </span>
+            <span class="material-icons-sharp"> dark_mode </span>
+          </div>
+        </header>
+
+        <!-- Info recentes -->
+      </div>
+    </div>
+
+    <script src="/script/jquery.js"></script>
+    <script src="/script/script.js"></script>
+  </body>
+</html>

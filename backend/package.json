@@ -1,0 +1,20 @@
+{
+  "name": "purificateur-air-backend",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Serveur du purificateur d'air (SHD 2023) : lecture série Arduino et API JSON",
+  "scripts": {
+    "start": "node app.js",
+    "demo": "node -e \"process.env.MODE='demo';require('./app.js')\""
+  },
+  "dependencies": {
+    "@serialport/parser-readline": "^12.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.22.3",
+    "serialport": "^12.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
