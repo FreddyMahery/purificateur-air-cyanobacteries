@@ -219,9 +219,6 @@ Projet du **groupe 06** du Science Hack Day Antananarivo 2023 :
 
 L'équipe a présenté le projet ensemble. La présentation PowerPoint a été conçue par un membre de l'équipe.
 
-<!-- À COMPLÉTER : préciser qui a conçu la présentation PowerPoint et le rôle exact de chacun.
-     Portraits : ajouter un tableau photo + nom seulement avec l'accord de chaque membre. -->
-
 ## Crédits
 
 - **Interface du tableau de bord** adaptée du tutoriel vidéo *« Tutoriel JavaScript – Tableau de bord d'administration responsive (Admin Dashboard with HTML CSS JS) »* (auteur à préciser).
